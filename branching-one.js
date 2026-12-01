@@ -1,5 +1,5 @@
 function helloWorld() {
-    console.log("Simple branching strategy");
+    console.log("Updated Branch One");
 }
 
 helloWorld();
